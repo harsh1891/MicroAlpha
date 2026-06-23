@@ -1,0 +1,86 @@
+{
+  "daily_results": {
+    "2024-01-01": {
+      "event_count": 1000000,
+      "latency_ms": [
+        3582.4177,
+        3627.1602,
+        3590.0278
+      ],
+      "median_latency_ms": 3590.0278,
+      "obi_mean": 0.2969982858555805,
+      "obi_std": 0.3912400200020472,
+      "tfi_mean": 0.5237549132747689,
+      "tfi_std": 0.43318967548526843,
+      "stuffing_events": 0,
+      "spread_vol_mean": 0.020189901215121903
+    },
+    "2024-01-02": {
+      "event_count": 1000000,
+      "latency_ms": [
+        3584.7544,
+        3684.2039,
+        3651.0132
+      ],
+      "median_latency_ms": 3651.0132,
+      "obi_mean": 0.3651548762732613,
+      "obi_std": 0.35919252974987026,
+      "tfi_mean": 0.5289089595847771,
+      "tfi_std": 0.3013519629163287,
+      "stuffing_events": 0,
+      "spread_vol_mean": 0.04931518112767484
+    },
+    "2024-01-03": {
+      "event_count": 1000000,
+      "latency_ms": [
+        3658.9728,
+        3547.7385,
+        3756.802
+      ],
+      "median_latency_ms": 3658.9728,
+      "obi_mean": 0.4344164502473163,
+      "obi_std": 0.3218055777770401,
+      "tfi_mean": 0.5074761519582438,
+      "tfi_std": 0.44446441669271686,
+      "stuffing_events": 0,
+      "spread_vol_mean": 0.02679149716994486
+    },
+    "2024-01-04": {
+      "event_count": 1000000,
+      "latency_ms": [
+        3538.9441,
+        3639.2378,
+        3562.7137
+      ],
+      "median_latency_ms": 3562.7137,
+      "obi_mean": 0.5617935437975947,
+      "obi_std": 0.3115881967252346,
+      "tfi_mean": 0.46759879608482985,
+      "tfi_std": 0.4375295042726195,
+      "stuffing_events": 0,
+      "spread_vol_mean": 0.04861214913765337
+    },
+    "2024-01-05": {
+      "event_count": 1000000,
+      "latency_ms": [
+        3538.1881,
+        3554.4028,
+        3548.8695
+      ],
+      "median_latency_ms": 3548.8695,
+      "obi_mean": 0.7291609059207498,
+      "obi_std": 0.3932792070899891,
+      "tfi_mean": 0.498517635967533,
+      "tfi_std": 0.4027705174416337,
+      "stuffing_events": 0,
+      "spread_vol_mean": 0.03314985233431956
+    }
+  },
+  "combined": {
+    "total_days": 5,
+    "total_events": 5000000,
+    "total_latency_ms": 18011.596999999998,
+    "average_latency_ms": 3602.3193999999994,
+    "throughput_events_per_sec": 277598.9269580038
+  }
+}

@@ -1,0 +1,8 @@
+.vscode/
+__pycache__/
+*.pyc
+venv/
+.venv/
+data/raw/
+data/binance_*.csv
+benchmark_results*.json
