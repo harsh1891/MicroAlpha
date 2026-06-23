@@ -5,4 +5,3 @@ venv/
 .venv/
 data/raw/
 data/binance_*.csv
-benchmark_results*.json
